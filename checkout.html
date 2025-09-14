@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce | Checkout</title>
+  <link rel="stylesheet" href="style5.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyShop</div>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Checkout -->
+  <section class="checkout">
+    <h2>Checkout</h2>
+
+    <!-- Order Summary -->
+    <div class="order-summary">
+      <h3>Order Summary</h3>
+      <p>Product 1 (x1) - $100</p>
+      <p>Product 2 (x2) - $300</p>
+      <strong>Total: $400</strong>
+    </div>
+
+    <!-- Shipping Info -->
+    <div class="shipping-info">
+      <h3>Shipping Information</h3>
+      <form action="order-confirmation.html" method="GET">
+        <label>Name: <input type="text" required></label><br>
+        <label>Email: <input type="email" required></label><br>
+        <label>Address: <textarea required></textarea></label><br>
+        <label>Phone: <input type="tel" required></label><br>
+        <button type="submit" class="btn">Place Order</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyShop | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

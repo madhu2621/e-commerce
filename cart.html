@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce | Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyShop</div>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html" class="active">Cart</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Cart List -->
+  <section class="cart-page">
+    <h2>Your Cart</h2>
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Title</th>
+          <th>Quantity</th>
+          <th>Price</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><img src="https://via.placeholder.com/80" alt=""></td>
+          <td>Product 1</td>
+          <td><input type="number" value="1" min="1"></td>
+          <td>$100</td>
+          <td>$100</td>
+        </tr>
+        <tr>
+          <td><img src="https://via.placeholder.com/80" alt=""></td>
+          <td>Product 2</td>
+          <td><input type="number" value="2" min="1"></td>
+          <td>$150</td>
+          <td>$300</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="cart-total">
+      <h3>Total Amount: $400</h3>
+      <a href="checkout.html" class="btn">Proceed to Checkout</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyShop | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

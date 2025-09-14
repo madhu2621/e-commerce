@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyShop</div>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+<li><a href="orderconfirm.html">order status</a></li>
+<li><a href="checkout.html">Checkout</a></li>
+
+
+
+
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="search.html">search</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section class="slider">
+    <h2>Big Sale – Up to 50% Off!</h2>
+  </section>
+
+  <!-- Shop by Category -->
+  <section class="categories">
+    <h2>Shop by Category</h2>
+    <div class="cat-container">
+      <div class="cat-box">Electronics</div>
+      <div class="cat-box">Clothing</div>
+      <div class="cat-box">Books</div>
+    </div>
+  </section>
+
+  <!-- Latest Products -->
+  <section class="products">
+    <h2>Latest Products</h2>
+    <div class="prod-container">
+      <div class="prod-card">Product 1</div>
+      <div class="prod-card">Product 2</div>
+      <div class="prod-card">Product 3</div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <h2>Why Shop With Us?</h2>
+    <p>Fast Delivery, Easy Returns, Secure Payment</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyShop | All Rights Reserved</p>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button onclick="scrollToTop()" id="scrollBtn">↑</button>
+
+  <script>
+    const scrollBtn = document.getElementById("scrollBtn");
+    window.onscroll = function () {
+      if (document.documentElement.scrollTop > 100) {
+        scrollBtn.style.display = "block";
+      } else {
+        scrollBtn.style.display = "none";
+      }
+    };
+    function scrollToTop() {
+      document.documentElement.scrollTop = 0;
+    }
+  </script>
+</body>
+</html>
